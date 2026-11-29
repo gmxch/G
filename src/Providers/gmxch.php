@@ -70,7 +70,8 @@ class gmxch extends Provider {
         }
     
         $res = $this->run('VisualCaptchaTask', $params);
-    
+        #var_dump($res);
+        
         if (isset($res['fail'])) return $res;
     
         $res = $res['done'];

@@ -80,6 +80,7 @@ class Zera {
                 
                 $set = microtime(true);
                 $sol = $this->_solve($zerC_p);
+                #var_dump($sol);
                 
                 if ($sol) {
                     $end = microtime(true);
